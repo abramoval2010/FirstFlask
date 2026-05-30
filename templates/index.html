@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная страница</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+</head>
+<body>
+  <div class="container">
+    <!-- Название сайта с тегом h1 -->
+    <h1>Добро пожаловать на мой первый сайт!</h1>
+
+    <!-- Текст-описание приложения с тегом p -->
+    <p>Это простое Flask-приложение, которое я создаю в рамках изучения курса Python в академии Синергия</p>
+
+    <!-- Изображение -->
+    <div class="image-container">
+      <img src="{{ url_for('static', filename='images/hello.jpg') }}" alt="Приветствие" class="welcome-image">
+    </div>
+
+    <!-- Дополнительное приветствие -->
+    <p class="greeting">Привет, Мой Мир!</p>
+  </div>
+</body>
+</html>

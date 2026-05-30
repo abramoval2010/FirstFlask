@@ -1,0 +1,74 @@
+/* Основные стили для всей страницы */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+
+    /* Центрирование всего содержимого */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Контейнер для центрирования контента */
+.container {
+    max-width: 800px;
+    width: 90%;  /* Адаптивная ширина */
+    margin: 0 auto;  /* Дополнительная страховка */
+    padding: 40px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+    /* Центрирование текста внутри */
+    text-align: center;
+}
+
+/* Стиль для заголовка h1 */
+h1 {
+    color: #333;
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+/* Стиль для текста-описания */
+p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Контейнер для изображения */
+.image-container {
+    margin: 30px 0;
+}
+
+/* Стиль для изображения */
+.welcome-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+
+    /* Центрирование изображения как блочного элемента */
+    display: block;
+    margin: 0 auto;
+}
+
+.welcome-image:hover {
+    transform: scale(1.02);
+}
+
+/* Дополнительное приветствие */
+.greeting {
+    font-size: 24px;
+    font-weight: bold;
+    color: #764ba2;
+    margin-top: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
